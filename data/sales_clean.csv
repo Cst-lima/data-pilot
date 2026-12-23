@@ -1,0 +1,994 @@
+﻿pedido;data;cliente;categoria;cidade;status;quantidade;preco;receita
+1;01/01/2025;380;Casa;São Paulo;Concluído;2;89,9;179,8
+2;24/01/2025;53;Esporte;Fortaleza;Concluído;1;119,5;119,5
+3;02/01/2025;16;Moda;Recife;Concluído;2;69,99;139,98
+4;18/01/2025;102;Casa;Fortaleza;Pendente;4;89,9;359,6
+5;15/01/2025;302;Esporte;São Paulo;Concluído;2;119,5;239,0
+6;11/01/2025;143;Moda;Curitiba;Concluído;3;69,99;209,97
+7;03/01/2025;195;Casa;Recife;Concluído;3;89,9;269,7
+8;26/01/2025;23;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+9;03/01/2025;283;Moda;São Paulo;Pendente;3;69,99;209,97
+10;23/01/2025;36;Esporte;Recife;Pendente;2;119,5;239,0
+11;03/01/2025;120;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+12;15/01/2025;326;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+13;12/01/2025;108;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+14;18/01/2025;374;Esporte;Curitiba;Concluído;4;119,5;478,0
+15;09/01/2025;328;Moda;Fortaleza;Concluído;2;69,99;139,98
+16;27/01/2025;29;Tecnologia;Curitiba;Concluído;3;249,9;749,7
+17;09/01/2025;34;Moda;Curitiba;Cancelado;3;69,99;209,97
+18;21/01/2025;256;Esporte;Salvador;Pendente;4;119,5;478,0
+19;09/01/2025;72;Esporte;Curitiba;Concluído;3;119,5;358,5
+20;19/01/2025;205;Moda;São Paulo;Concluído;2;69,99;139,98
+21;03/01/2025;25;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+22;26/01/2025;349;Esporte;Salvador;Cancelado;1;119,5;119,5
+23;13/01/2025;306;Moda;Salvador;Concluído;3;69,99;209,97
+24;22/01/2025;370;Casa;Recife;Pendente;3;89,9;269,7
+25;04/01/2025;151;Tecnologia;Salvador;Concluído;4;249,9;999,6
+26;24/01/2025;369;Casa;São Paulo;Concluído;2;89,9;179,8
+27;28/01/2025;321;Casa;São Paulo;Pendente;2;89,9;179,8
+28;12/01/2025;83;Esporte;São Paulo;Concluído;1;119,5;119,5
+29;16/01/2025;10;Tecnologia;Recife;Concluído;3;249,9;749,7
+30;02/01/2025;124;Esporte;São Paulo;Concluído;1;119,5;119,5
+31;27/01/2025;36;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+32;22/01/2025;244;Esporte;São Paulo;Concluído;3;119,5;358,5
+33;07/01/2025;277;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+34;22/01/2025;333;Moda;São Paulo;Concluído;4;69,99;279,96
+35;08/01/2025;116;Casa;Recife;Concluído;1;89,9;89,9
+36;19/01/2025;113;Esporte;Recife;Concluído;1;119,5;119,5
+37;03/01/2025;17;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+38;09/01/2025;343;Esporte;Salvador;Concluído;2;119,5;239,0
+39;08/01/2025;243;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+40;04/01/2025;338;Casa;Salvador;Concluído;4;89,9;359,6
+41;15/01/2025;374;Moda;Recife;Pendente;1;69,99;69,99
+42;13/01/2025;373;Casa;São Paulo;Concluído;2;89,9;179,8
+43;07/01/2025;275;Esporte;Salvador;Concluído;4;119,5;478,0
+44;09/01/2025;237;Esporte;Curitiba;Concluído;4;119,5;478,0
+45;02/01/2025;334;Casa;São Paulo;Concluído;1;89,9;89,9
+46;06/01/2025;209;Esporte;Salvador;Concluído;2;119,5;239,0
+47;02/01/2025;85;Moda;Salvador;Concluído;4;69,99;279,96
+48;26/01/2025;233;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+49;07/01/2025;152;Esporte;Curitiba;Concluído;1;119,5;119,5
+50;02/01/2025;26;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+51;17/01/2025;42;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+52;22/01/2025;121;Casa;Salvador;Concluído;2;89,9;179,8
+53;20/01/2025;42;Casa;Salvador;Pendente;3;89,9;269,7
+54;07/02/2025;343;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+55;13/02/2025;68;Tecnologia;Fortaleza;Pendente;3;249,9;749,7
+56;11/02/2025;38;Moda;Recife;Concluído;1;69,99;69,99
+57;18/02/2025;110;Casa;São Paulo;Concluído;2;89,9;179,8
+58;03/02/2025;126;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+59;27/02/2025;279;Moda;Fortaleza;Concluído;1;69,99;69,99
+60;22/02/2025;54;Tecnologia;Curitiba;Concluído;1;249,9;249,9
+61;24/02/2025;284;Casa;Curitiba;Concluído;3;89,9;269,7
+62;23/02/2025;176;Esporte;Curitiba;Pendente;3;119,5;358,5
+63;09/02/2025;27;Moda;Recife;Pendente;4;69,99;279,96
+64;02/02/2025;2;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+65;24/02/2025;227;Esporte;São Paulo;Concluído;1;119,5;119,5
+66;03/02/2025;354;Casa;Curitiba;Concluído;1;89,9;89,9
+67;19/02/2025;283;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+68;10/02/2025;187;Casa;Rio de Janeiro;Concluído;3;89,9;269,7
+69;22/02/2025;128;Esporte;Fortaleza;Concluído;3;119,5;358,5
+70;20/02/2025;80;Moda;Curitiba;Concluído;2;69,99;139,98
+71;01/02/2025;92;Moda;Fortaleza;Concluído;4;69,99;279,96
+72;09/02/2025;82;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+73;28/02/2025;241;Casa;Curitiba;Concluído;4;89,9;359,6
+74;10/02/2025;117;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+75;11/02/2025;143;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+76;21/02/2025;261;Tecnologia;Salvador;Pendente;3;249,9;749,7
+77;04/02/2025;134;Casa;Curitiba;Cancelado;3;89,9;269,7
+78;04/02/2025;306;Casa;Salvador;Concluído;3;89,9;269,7
+79;20/02/2025;262;Moda;Recife;Concluído;2;69,99;139,98
+80;02/02/2025;363;Tecnologia;Salvador;Concluído;2;249,9;499,8
+81;14/02/2025;36;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+82;24/02/2025;154;Casa;São Paulo;Concluído;4;89,9;359,6
+83;13/02/2025;357;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+84;14/02/2025;341;Esporte;Salvador;Pendente;2;119,5;239,0
+85;13/02/2025;281;Tecnologia;Rio de Janeiro;Concluído;3;249,9;749,7
+86;07/02/2025;221;Tecnologia;Rio de Janeiro;Cancelado;3;249,9;749,7
+87;15/02/2025;227;Moda;Fortaleza;Concluído;4;69,99;279,96
+88;22/02/2025;44;Esporte;São Paulo;Concluído;3;119,5;358,5
+89;27/02/2025;121;Casa;Fortaleza;Concluído;2;89,9;179,8
+90;05/02/2025;13;Esporte;Recife;Concluído;4;119,5;478,0
+91;15/02/2025;213;Casa;Fortaleza;Cancelado;2;89,9;179,8
+92;16/02/2025;205;Moda;Curitiba;Concluído;1;69,99;69,99
+93;25/02/2025;218;Casa;Curitiba;Concluído;4;89,9;359,6
+94;18/02/2025;128;Casa;Rio de Janeiro;Concluído;4;89,9;359,6
+95;26/02/2025;238;Esporte;Fortaleza;Concluído;3;119,5;358,5
+96;20/02/2025;369;Moda;São Paulo;Concluído;4;69,99;279,96
+97;24/02/2025;244;Esporte;Salvador;Concluído;2;119,5;239,0
+98;25/02/2025;267;Tecnologia;Salvador;Pendente;2;249,9;499,8
+99;15/02/2025;40;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+100;11/02/2025;164;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+101;08/03/2025;197;Esporte;Fortaleza;Concluído;2;119,5;239,0
+102;14/03/2025;209;Casa;São Paulo;Concluído;4;89,9;359,6
+103;02/03/2025;106;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+104;28/03/2025;295;Casa;Salvador;Concluído;1;89,9;89,9
+105;10/03/2025;200;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+106;08/03/2025;140;Moda;Salvador;Concluído;1;69,99;69,99
+107;11/03/2025;343;Moda;Fortaleza;Concluído;2;69,99;139,98
+108;05/03/2025;319;Moda;São Paulo;Concluído;4;69,99;279,96
+109;03/03/2025;330;Casa;Salvador;Concluído;4;89,9;359,6
+110;02/03/2025;134;Esporte;Salvador;Concluído;2;119,5;239,0
+111;11/03/2025;173;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+112;09/03/2025;42;Moda;Salvador;Concluído;1;69,99;69,99
+113;08/03/2025;333;Tecnologia;Recife;Pendente;1;249,9;249,9
+114;08/03/2025;103;Casa;Rio de Janeiro;Concluído;2;89,9;179,8
+115;05/03/2025;243;Esporte;Fortaleza;Concluído;2;119,5;239,0
+116;23/03/2025;132;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+117;25/03/2025;84;Casa;São Paulo;Concluído;1;89,9;89,9
+118;19/03/2025;347;Tecnologia;Salvador;Concluído;2;249,9;499,8
+119;19/03/2025;354;Casa;Rio de Janeiro;Pendente;2;89,9;179,8
+120;23/03/2025;155;Casa;Rio de Janeiro;Pendente;1;89,9;89,9
+121;12/03/2025;273;Casa;Salvador;Pendente;3;89,9;269,7
+122;17/03/2025;332;Casa;São Paulo;Concluído;4;89,9;359,6
+123;04/03/2025;222;Moda;São Paulo;Pendente;4;69,99;279,96
+124;14/03/2025;91;Esporte;Fortaleza;Concluído;3;119,5;358,5
+125;15/03/2025;224;Moda;Rio de Janeiro;Cancelado;3;69,99;209,97
+126;28/03/2025;126;Tecnologia;Rio de Janeiro;Concluído;3;249,9;749,7
+127;08/03/2025;238;Moda;São Paulo;Cancelado;4;69,99;279,96
+128;01/03/2025;254;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+129;07/03/2025;182;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+130;20/03/2025;360;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+131;03/03/2025;124;Esporte;Fortaleza;Concluído;4;119,5;478,0
+132;23/03/2025;244;Esporte;Fortaleza;Concluído;4;119,5;478,0
+133;03/03/2025;151;Casa;Curitiba;Concluído;2;89,9;179,8
+134;22/03/2025;298;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+135;24/03/2025;282;Moda;São Paulo;Concluído;4;69,99;279,96
+136;10/03/2025;129;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+137;04/03/2025;275;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+138;24/03/2025;248;Esporte;São Paulo;Cancelado;3;119,5;358,5
+139;27/03/2025;100;Casa;São Paulo;Concluído;3;89,9;269,7
+140;10/03/2025;8;Esporte;Fortaleza;Concluído;2;119,5;239,0
+141;02/03/2025;28;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+142;04/03/2025;7;Moda;São Paulo;Concluído;4;69,99;279,96
+143;15/03/2025;175;Moda;Curitiba;Concluído;3;69,99;209,97
+144;04/03/2025;34;Moda;Salvador;Concluído;1;69,99;69,99
+145;05/03/2025;77;Casa;Rio de Janeiro;Cancelado;3;89,9;269,7
+146;08/03/2025;61;Casa;São Paulo;Concluído;2;89,9;179,8
+147;15/03/2025;227;Moda;São Paulo;Cancelado;4;69,99;279,96
+148;19/03/2025;318;Tecnologia;Recife;Cancelado;1;249,9;249,9
+149;21/03/2025;109;Esporte;São Paulo;Pendente;1;119,5;119,5
+150;08/03/2025;89;Esporte;São Paulo;Concluído;2;119,5;239,0
+151;14/03/2025;231;Casa;Fortaleza;Cancelado;4;89,9;359,6
+152;02/03/2025;119;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+153;22/03/2025;120;Casa;São Paulo;Pendente;2;89,9;179,8
+154;04/03/2025;279;Moda;Curitiba;Pendente;2;69,99;139,98
+155;27/03/2025;73;Tecnologia;Recife;Concluído;2;249,9;499,8
+156;20/03/2025;292;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+157;23/03/2025;156;Moda;Fortaleza;Concluído;3;69,99;209,97
+158;15/03/2025;42;Moda;São Paulo;Concluído;4;69,99;279,96
+159;20/03/2025;129;Tecnologia;Recife;Concluído;2;249,9;499,8
+160;25/03/2025;345;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+161;16/03/2025;266;Esporte;Fortaleza;Concluído;3;119,5;358,5
+162;19/03/2025;224;Esporte;Fortaleza;Concluído;1;119,5;119,5
+163;12/03/2025;210;Moda;São Paulo;Concluído;1;69,99;69,99
+164;11/03/2025;211;Esporte;Fortaleza;Concluído;3;119,5;358,5
+165;27/03/2025;282;Moda;Recife;Concluído;1;69,99;69,99
+166;09/04/2025;166;Tecnologia;Recife;Concluído;1;249,9;249,9
+167;14/04/2025;28;Moda;Curitiba;Concluído;3;69,99;209,97
+168;21/04/2025;227;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+169;18/04/2025;68;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+170;01/04/2025;323;Casa;São Paulo;Concluído;2;89,9;179,8
+171;18/04/2025;8;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+172;27/04/2025;59;Esporte;Salvador;Concluído;2;119,5;239,0
+173;23/04/2025;150;Moda;São Paulo;Concluído;4;69,99;279,96
+174;16/04/2025;125;Moda;Salvador;Concluído;2;69,99;139,98
+175;07/04/2025;307;Moda;São Paulo;Concluído;1;69,99;69,99
+176;25/04/2025;213;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+177;10/04/2025;372;Casa;São Paulo;Cancelado;4;89,9;359,6
+178;15/04/2025;276;Esporte;Salvador;Concluído;3;119,5;358,5
+179;15/04/2025;165;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+180;08/04/2025;211;Moda;Recife;Concluído;4;69,99;279,96
+181;13/04/2025;340;Moda;Rio de Janeiro;Pendente;2;69,99;139,98
+182;02/04/2025;65;Moda;São Paulo;Cancelado;3;69,99;209,97
+183;28/04/2025;226;Casa;Recife;Concluído;4;89,9;359,6
+184;24/04/2025;74;Casa;Salvador;Pendente;2;89,9;179,8
+185;16/04/2025;136;Casa;São Paulo;Cancelado;4;89,9;359,6
+186;28/04/2025;169;Casa;Rio de Janeiro;Pendente;4;89,9;359,6
+187;21/04/2025;368;Tecnologia;Rio de Janeiro;Concluído;1;249,9;249,9
+188;08/04/2025;324;Casa;Fortaleza;Concluído;2;89,9;179,8
+189;14/04/2025;51;Casa;Rio de Janeiro;Pendente;1;89,9;89,9
+190;06/04/2025;356;Moda;São Paulo;Concluído;1;69,99;69,99
+191;26/04/2025;29;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+192;05/04/2025;126;Moda;São Paulo;Concluído;2;69,99;139,98
+193;06/04/2025;41;Esporte;São Paulo;Concluído;2;119,5;239,0
+194;19/04/2025;74;Moda;Curitiba;Concluído;3;69,99;209,97
+195;09/04/2025;342;Moda;Recife;Concluído;3;69,99;209,97
+196;03/04/2025;227;Esporte;São Paulo;Cancelado;3;119,5;358,5
+197;23/04/2025;129;Moda;Salvador;Concluído;2;69,99;139,98
+198;28/04/2025;248;Moda;Recife;Concluído;4;69,99;279,96
+199;19/04/2025;152;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+200;09/04/2025;5;Moda;São Paulo;Pendente;1;69,99;69,99
+201;27/04/2025;147;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+202;21/04/2025;98;Esporte;São Paulo;Concluído;2;119,5;239,0
+203;21/04/2025;331;Casa;Recife;Concluído;4;89,9;359,6
+204;19/04/2025;187;Casa;Fortaleza;Concluído;1;89,9;89,9
+205;11/04/2025;213;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+206;17/04/2025;257;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+207;26/04/2025;152;Moda;Fortaleza;Concluído;1;69,99;69,99
+208;03/04/2025;73;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+209;03/04/2025;203;Tecnologia;Recife;Concluído;1;249,9;249,9
+210;12/04/2025;345;Moda;Fortaleza;Pendente;3;69,99;209,97
+211;27/04/2025;327;Moda;São Paulo;Concluído;2;69,99;139,98
+212;01/04/2025;318;Moda;São Paulo;Concluído;2;69,99;139,98
+213;21/04/2025;238;Casa;Fortaleza;Concluído;4;89,9;359,6
+214;05/04/2025;24;Casa;Recife;Concluído;4;89,9;359,6
+215;04/04/2025;121;Casa;São Paulo;Concluído;4;89,9;359,6
+216;12/04/2025;344;Moda;Fortaleza;Concluído;4;69,99;279,96
+217;14/04/2025;336;Esporte;Recife;Concluído;4;119,5;478,0
+218;02/04/2025;354;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+219;08/04/2025;186;Moda;Recife;Pendente;3;69,99;209,97
+220;02/04/2025;204;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+221;03/04/2025;340;Moda;Curitiba;Pendente;1;69,99;69,99
+222;26/04/2025;171;Casa;Curitiba;Concluído;2;89,9;179,8
+223;27/04/2025;284;Casa;Curitiba;Cancelado;2;89,9;179,8
+224;11/04/2025;76;Esporte;Rio de Janeiro;Cancelado;1;119,5;119,5
+225;28/04/2025;75;Tecnologia;Curitiba;Concluído;3;249,9;749,7
+226;04/05/2025;339;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+227;12/05/2025;122;Casa;São Paulo;Concluído;1;89,9;89,9
+228;09/05/2025;27;Esporte;Curitiba;Concluído;1;119,5;119,5
+229;16/05/2025;230;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+230;17/05/2025;114;Moda;São Paulo;Concluído;3;69,99;209,97
+231;21/05/2025;16;Moda;Recife;Concluído;4;69,99;279,96
+232;22/05/2025;56;Moda;Salvador;Concluído;1;69,99;69,99
+233;11/05/2025;312;Casa;Curitiba;Concluído;2;89,9;179,8
+234;20/05/2025;325;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+235;20/05/2025;272;Moda;São Paulo;Concluído;4;69,99;279,96
+236;26/05/2025;360;Casa;Recife;Pendente;2;89,9;179,8
+237;15/05/2025;117;Moda;Salvador;Concluído;4;69,99;279,96
+238;14/05/2025;374;Moda;Recife;Concluído;4;69,99;279,96
+239;22/05/2025;131;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+240;03/05/2025;44;Casa;Recife;Concluído;1;89,9;89,9
+241;26/05/2025;67;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+242;14/05/2025;182;Casa;Rio de Janeiro;Pendente;4;89,9;359,6
+243;10/05/2025;308;Casa;São Paulo;Concluído;1;89,9;89,9
+244;05/05/2025;337;Esporte;Salvador;Concluído;1;119,5;119,5
+245;28/05/2025;285;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+246;26/05/2025;220;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+247;01/05/2025;93;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+248;01/05/2025;93;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+249;05/05/2025;380;Casa;Fortaleza;Concluído;1;89,9;89,9
+250;13/05/2025;215;Esporte;Salvador;Concluído;2;119,5;239,0
+251;10/05/2025;370;Tecnologia;São Paulo;Cancelado;1;249,9;249,9
+252;05/05/2025;81;Casa;Rio de Janeiro;Cancelado;1;89,9;89,9
+253;09/05/2025;227;Casa;Fortaleza;Concluído;4;89,9;359,6
+254;14/05/2025;140;Moda;Curitiba;Concluído;1;69,99;69,99
+255;14/05/2025;57;Tecnologia;São Paulo;Pendente;4;249,9;999,6
+256;02/05/2025;113;Tecnologia;Salvador;Cancelado;1;249,9;249,9
+257;07/05/2025;155;Casa;Curitiba;Concluído;3;89,9;269,7
+258;11/05/2025;62;Tecnologia;Recife;Concluído;4;249,9;999,6
+259;05/05/2025;195;Esporte;São Paulo;Concluído;3;119,5;358,5
+260;13/05/2025;380;Casa;Recife;Concluído;1;89,9;89,9
+261;03/05/2025;161;Moda;São Paulo;Concluído;4;69,99;279,96
+262;10/05/2025;59;Moda;Salvador;Concluído;3;69,99;209,97
+263;26/05/2025;317;Esporte;Salvador;Concluído;1;119,5;119,5
+264;28/05/2025;55;Moda;Curitiba;Concluído;4;69,99;279,96
+265;13/05/2025;159;Casa;Fortaleza;Concluído;2;89,9;179,8
+266;25/05/2025;87;Tecnologia;Recife;Concluído;1;249,9;249,9
+267;25/05/2025;179;Esporte;São Paulo;Pendente;2;119,5;239,0
+268;04/05/2025;75;Esporte;São Paulo;Concluído;2;119,5;239,0
+269;25/05/2025;336;Esporte;Recife;Concluído;4;119,5;478,0
+270;25/05/2025;289;Moda;Rio de Janeiro;Cancelado;4;69,99;279,96
+271;28/05/2025;322;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+272;16/05/2025;227;Casa;Fortaleza;Concluído;3;89,9;269,7
+273;12/05/2025;260;Casa;Recife;Concluído;4;89,9;359,6
+274;02/05/2025;30;Moda;São Paulo;Concluído;1;69,99;69,99
+275;20/05/2025;305;Casa;São Paulo;Concluído;4;89,9;359,6
+276;15/05/2025;293;Casa;Fortaleza;Concluído;3;89,9;269,7
+277;17/05/2025;78;Moda;Recife;Concluído;1;69,99;69,99
+278;23/05/2025;44;Tecnologia;São Paulo;Pendente;2;249,9;499,8
+279;08/05/2025;363;Casa;Salvador;Concluído;2;89,9;179,8
+280;12/05/2025;145;Tecnologia;Salvador;Concluído;3;249,9;749,7
+281;26/05/2025;324;Casa;Fortaleza;Concluído;1;89,9;89,9
+282;04/05/2025;286;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+283;24/05/2025;337;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+284;19/05/2025;340;Casa;Curitiba;Concluído;3;89,9;269,7
+285;05/05/2025;305;Moda;Fortaleza;Concluído;3;69,99;209,97
+286;21/05/2025;169;Moda;Rio de Janeiro;Concluído;1;69,99;69,99
+287;17/05/2025;186;Moda;Recife;Concluído;3;69,99;209,97
+288;07/05/2025;175;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+289;05/05/2025;80;Esporte;Recife;Concluído;1;119,5;119,5
+290;22/05/2025;173;Casa;Rio de Janeiro;Cancelado;2;89,9;179,8
+291;05/05/2025;84;Moda;Curitiba;Cancelado;2;69,99;139,98
+292;02/05/2025;211;Moda;São Paulo;Pendente;2;69,99;139,98
+293;20/05/2025;146;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+294;10/05/2025;241;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+295;15/05/2025;145;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+296;27/05/2025;103;Esporte;Rio de Janeiro;Cancelado;2;119,5;239,0
+297;02/05/2025;329;Tecnologia;Salvador;Concluído;1;249,9;249,9
+298;10/05/2025;43;Casa;Rio de Janeiro;Concluído;3;89,9;269,7
+299;17/05/2025;76;Moda;Rio de Janeiro;Concluído;1;69,99;69,99
+300;27/05/2025;231;Esporte;São Paulo;Concluído;4;119,5;478,0
+301;13/05/2025;258;Casa;São Paulo;Concluído;4;89,9;359,6
+302;12/05/2025;115;Casa;Recife;Concluído;1;89,9;89,9
+303;26/05/2025;75;Tecnologia;Curitiba;Concluído;3;249,9;749,7
+304;23/06/2025;72;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+305;03/06/2025;10;Casa;São Paulo;Concluído;2;89,9;179,8
+306;04/06/2025;148;Moda;Curitiba;Concluído;1;69,99;69,99
+307;08/06/2025;215;Casa;Fortaleza;Cancelado;4;89,9;359,6
+308;04/06/2025;256;Casa;São Paulo;Concluído;1;89,9;89,9
+309;23/06/2025;74;Esporte;São Paulo;Concluído;1;119,5;119,5
+310;08/06/2025;293;Tecnologia;Salvador;Concluído;1;249,9;249,9
+311;03/06/2025;270;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+312;28/06/2025;241;Moda;Recife;Pendente;4;69,99;279,96
+313;09/06/2025;9;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+314;24/06/2025;337;Esporte;Fortaleza;Concluído;3;119,5;358,5
+315;02/06/2025;181;Esporte;São Paulo;Concluído;2;119,5;239,0
+316;23/06/2025;246;Moda;Fortaleza;Concluído;2;69,99;139,98
+317;23/06/2025;235;Casa;Recife;Concluído;2;89,9;179,8
+318;26/06/2025;103;Casa;Recife;Concluído;3;89,9;269,7
+319;27/06/2025;279;Moda;Salvador;Concluído;1;69,99;69,99
+320;10/06/2025;183;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+321;04/06/2025;189;Tecnologia;Salvador;Concluído;4;249,9;999,6
+322;11/06/2025;96;Moda;Salvador;Concluído;3;69,99;209,97
+323;26/06/2025;43;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+324;20/06/2025;93;Moda;São Paulo;Concluído;3;69,99;209,97
+325;03/06/2025;168;Casa;Fortaleza;Concluído;3;89,9;269,7
+326;20/06/2025;368;Moda;Salvador;Concluído;4;69,99;279,96
+327;15/06/2025;22;Tecnologia;Fortaleza;Concluído;4;249,9;999,6
+328;21/06/2025;30;Tecnologia;Recife;Pendente;4;249,9;999,6
+329;17/06/2025;348;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+330;02/06/2025;65;Moda;Recife;Concluído;3;69,99;209,97
+331;13/06/2025;291;Tecnologia;Recife;Cancelado;2;249,9;499,8
+332;12/06/2025;191;Moda;Salvador;Concluído;2;69,99;139,98
+333;13/06/2025;161;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+334;01/06/2025;377;Casa;Curitiba;Concluído;4;89,9;359,6
+335;09/06/2025;134;Casa;Fortaleza;Concluído;2;89,9;179,8
+336;23/06/2025;252;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+337;15/06/2025;89;Casa;Fortaleza;Concluído;1;89,9;89,9
+338;22/06/2025;178;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+339;28/06/2025;81;Tecnologia;Fortaleza;Pendente;2;249,9;499,8
+340;17/06/2025;115;Tecnologia;Recife;Concluído;2;249,9;499,8
+341;26/06/2025;253;Esporte;Recife;Concluído;3;119,5;358,5
+342;26/06/2025;283;Moda;Curitiba;Cancelado;1;69,99;69,99
+343;10/06/2025;204;Casa;Fortaleza;Concluído;4;89,9;359,6
+344;27/06/2025;295;Moda;Recife;Concluído;3;69,99;209,97
+345;15/06/2025;239;Casa;Fortaleza;Concluído;3;89,9;269,7
+346;27/06/2025;283;Esporte;Fortaleza;Cancelado;2;119,5;239,0
+347;14/06/2025;258;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+348;10/06/2025;85;Esporte;Curitiba;Concluído;2;119,5;239,0
+349;17/06/2025;146;Tecnologia;Rio de Janeiro;Concluído;3;249,9;749,7
+350;21/06/2025;283;Esporte;São Paulo;Concluído;3;119,5;358,5
+351;17/06/2025;329;Casa;Curitiba;Cancelado;2;89,9;179,8
+352;22/06/2025;320;Esporte;Fortaleza;Cancelado;3;119,5;358,5
+353;27/06/2025;15;Casa;Recife;Concluído;3;89,9;269,7
+354;25/06/2025;293;Esporte;Salvador;Cancelado;1;119,5;119,5
+355;21/06/2025;280;Moda;São Paulo;Pendente;3;69,99;209,97
+356;08/06/2025;351;Moda;Salvador;Concluído;4;69,99;279,96
+357;23/06/2025;31;Casa;Curitiba;Concluído;4;89,9;359,6
+358;15/06/2025;105;Moda;São Paulo;Cancelado;2;69,99;139,98
+359;28/06/2025;368;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+360;25/06/2025;190;Esporte;São Paulo;Concluído;1;119,5;119,5
+361;08/06/2025;239;Tecnologia;Recife;Concluído;4;249,9;999,6
+362;05/06/2025;50;Esporte;Recife;Concluído;4;119,5;478,0
+363;08/06/2025;82;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+364;25/06/2025;82;Esporte;Salvador;Concluído;4;119,5;478,0
+365;10/06/2025;255;Moda;Recife;Concluído;4;69,99;279,96
+366;08/06/2025;111;Moda;São Paulo;Concluído;1;69,99;69,99
+367;10/06/2025;254;Casa;São Paulo;Pendente;4;89,9;359,6
+368;18/06/2025;5;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+369;09/06/2025;373;Esporte;São Paulo;Concluído;3;119,5;358,5
+370;13/06/2025;27;Casa;São Paulo;Concluído;2;89,9;179,8
+371;18/06/2025;148;Tecnologia;Recife;Concluído;4;249,9;999,6
+372;27/06/2025;320;Tecnologia;Fortaleza;Cancelado;1;249,9;249,9
+373;04/06/2025;202;Esporte;São Paulo;Concluído;3;119,5;358,5
+374;07/06/2025;309;Esporte;São Paulo;Concluído;1;119,5;119,5
+375;02/06/2025;71;Casa;Fortaleza;Concluído;4;89,9;359,6
+376;05/06/2025;311;Moda;São Paulo;Concluído;3;69,99;209,97
+377;06/06/2025;202;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+378;23/06/2025;289;Moda;São Paulo;Concluído;1;69,99;69,99
+379;11/06/2025;345;Tecnologia;Recife;Concluído;3;249,9;749,7
+380;20/06/2025;243;Casa;São Paulo;Pendente;2;89,9;179,8
+381;19/06/2025;246;Casa;Curitiba;Concluído;4;89,9;359,6
+382;27/06/2025;349;Esporte;Curitiba;Concluído;1;119,5;119,5
+383;01/06/2025;226;Esporte;São Paulo;Concluído;2;119,5;239,0
+384;23/06/2025;105;Moda;Salvador;Concluído;4;69,99;279,96
+385;23/07/2025;71;Casa;São Paulo;Concluído;3;89,9;269,7
+386;17/07/2025;193;Moda;São Paulo;Concluído;4;69,99;279,96
+387;18/07/2025;182;Tecnologia;Fortaleza;Pendente;3;249,9;749,7
+388;07/07/2025;127;Moda;São Paulo;Concluído;3;69,99;209,97
+389;10/07/2025;148;Esporte;Fortaleza;Concluído;4;119,5;478,0
+390;16/07/2025;179;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+391;19/07/2025;347;Casa;São Paulo;Concluído;4;89,9;359,6
+392;25/07/2025;75;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+393;12/07/2025;227;Casa;Fortaleza;Concluído;4;89,9;359,6
+394;07/07/2025;276;Esporte;São Paulo;Concluído;3;119,5;358,5
+395;04/07/2025;316;Esporte;Fortaleza;Cancelado;2;119,5;239,0
+396;02/07/2025;343;Esporte;São Paulo;Concluído;2;119,5;239,0
+397;04/07/2025;212;Casa;São Paulo;Concluído;1;89,9;89,9
+398;01/07/2025;282;Esporte;Curitiba;Concluído;4;119,5;478,0
+399;21/07/2025;103;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+400;21/07/2025;31;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+401;06/07/2025;214;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+402;26/07/2025;254;Moda;Curitiba;Concluído;1;69,99;69,99
+403;10/07/2025;291;Casa;São Paulo;Concluído;3;89,9;269,7
+404;15/07/2025;329;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+405;28/07/2025;259;Esporte;Salvador;Concluído;2;119,5;239,0
+406;11/07/2025;84;Casa;Fortaleza;Concluído;3;89,9;269,7
+407;01/07/2025;378;Esporte;São Paulo;Concluído;2;119,5;239,0
+408;20/07/2025;328;Esporte;Salvador;Concluído;3;119,5;358,5
+409;13/07/2025;343;Casa;Recife;Concluído;2;89,9;179,8
+410;11/07/2025;128;Moda;Recife;Concluído;4;69,99;279,96
+411;15/07/2025;137;Esporte;São Paulo;Concluído;1;119,5;119,5
+412;21/07/2025;185;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+413;15/07/2025;158;Casa;Curitiba;Concluído;3;89,9;269,7
+414;21/07/2025;152;Casa;São Paulo;Cancelado;2;89,9;179,8
+415;05/07/2025;245;Esporte;Curitiba;Concluído;3;119,5;358,5
+416;23/07/2025;282;Moda;Salvador;Concluído;2;69,99;139,98
+417;22/07/2025;306;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+418;03/07/2025;289;Tecnologia;Recife;Concluído;2;249,9;499,8
+419;06/07/2025;168;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+420;22/07/2025;106;Casa;Fortaleza;Cancelado;4;89,9;359,6
+421;17/07/2025;229;Casa;Rio de Janeiro;Concluído;4;89,9;359,6
+422;17/07/2025;213;Esporte;Salvador;Cancelado;1;119,5;119,5
+423;22/07/2025;158;Moda;Fortaleza;Concluído;4;69,99;279,96
+424;27/07/2025;2;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+425;14/07/2025;177;Casa;Fortaleza;Concluído;1;89,9;89,9
+426;16/07/2025;17;Casa;São Paulo;Concluído;2;89,9;179,8
+427;25/07/2025;329;Esporte;Fortaleza;Pendente;4;119,5;478,0
+428;13/07/2025;230;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+429;22/07/2025;339;Casa;Rio de Janeiro;Concluído;2;89,9;179,8
+430;04/07/2025;92;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+431;27/07/2025;2;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+432;22/07/2025;369;Moda;São Paulo;Concluído;4;69,99;279,96
+433;08/07/2025;236;Esporte;São Paulo;Concluído;3;119,5;358,5
+434;24/07/2025;58;Esporte;Recife;Pendente;4;119,5;478,0
+435;08/07/2025;106;Casa;Recife;Concluído;1;89,9;89,9
+436;20/07/2025;345;Moda;Fortaleza;Concluído;2;69,99;139,98
+437;13/07/2025;225;Casa;Curitiba;Concluído;2;89,9;179,8
+438;05/07/2025;258;Casa;São Paulo;Concluído;3;89,9;269,7
+439;08/07/2025;155;Tecnologia;Curitiba;Pendente;2;249,9;499,8
+440;10/07/2025;141;Moda;Recife;Concluído;2;69,99;139,98
+441;18/07/2025;254;Moda;Recife;Concluído;4;69,99;279,96
+442;23/07/2025;214;Tecnologia;Salvador;Concluído;3;249,9;749,7
+443;06/07/2025;276;Moda;Salvador;Concluído;2;69,99;139,98
+444;28/07/2025;363;Tecnologia;Curitiba;Concluído;1;249,9;249,9
+445;14/07/2025;286;Moda;São Paulo;Concluído;4;69,99;279,96
+446;09/07/2025;105;Esporte;São Paulo;Pendente;1;119,5;119,5
+447;28/07/2025;190;Moda;Recife;Concluído;2;69,99;139,98
+448;09/07/2025;194;Casa;Fortaleza;Cancelado;1;89,9;89,9
+449;07/07/2025;301;Casa;Fortaleza;Pendente;2;89,9;179,8
+450;07/07/2025;171;Moda;São Paulo;Concluído;2;69,99;139,98
+451;24/07/2025;61;Esporte;Fortaleza;Concluído;2;119,5;239,0
+452;13/07/2025;123;Esporte;São Paulo;Concluído;3;119,5;358,5
+453;15/07/2025;274;Moda;Fortaleza;Concluído;3;69,99;209,97
+454;12/07/2025;263;Tecnologia;Salvador;Concluído;1;249,9;249,9
+455;25/08/2025;164;Moda;Curitiba;Concluído;3;69,99;209,97
+456;02/08/2025;289;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+457;09/08/2025;284;Casa;São Paulo;Cancelado;4;89,9;359,6
+458;05/08/2025;101;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+459;16/08/2025;282;Esporte;Fortaleza;Pendente;3;119,5;358,5
+460;25/08/2025;251;Tecnologia;Fortaleza;Pendente;4;249,9;999,6
+461;06/08/2025;376;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+462;24/08/2025;280;Esporte;Salvador;Concluído;1;119,5;119,5
+463;27/08/2025;39;Casa;Rio de Janeiro;Pendente;1;89,9;89,9
+464;14/08/2025;71;Casa;Rio de Janeiro;Pendente;2;89,9;179,8
+465;23/08/2025;78;Casa;Recife;Concluído;4;89,9;359,6
+466;02/08/2025;317;Tecnologia;Fortaleza;Pendente;4;249,9;999,6
+467;01/08/2025;4;Moda;São Paulo;Concluído;4;69,99;279,96
+468;01/08/2025;272;Casa;Fortaleza;Concluído;3;89,9;269,7
+469;17/08/2025;358;Casa;Fortaleza;Concluído;2;89,9;179,8
+470;04/08/2025;269;Casa;Curitiba;Concluído;2;89,9;179,8
+471;27/08/2025;182;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+472;13/08/2025;236;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+473;22/08/2025;42;Tecnologia;Fortaleza;Pendente;1;249,9;249,9
+474;13/08/2025;195;Casa;Salvador;Concluído;4;89,9;359,6
+475;21/08/2025;5;Casa;Fortaleza;Concluído;1;89,9;89,9
+476;28/08/2025;223;Moda;Fortaleza;Concluído;1;69,99;69,99
+477;08/08/2025;109;Casa;Rio de Janeiro;Cancelado;4;89,9;359,6
+478;02/08/2025;39;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+479;28/08/2025;162;Esporte;Recife;Concluído;2;119,5;239,0
+480;03/08/2025;154;Moda;Curitiba;Cancelado;2;69,99;139,98
+481;22/08/2025;277;Moda;São Paulo;Concluído;2;69,99;139,98
+482;17/08/2025;178;Casa;Recife;Concluído;4;89,9;359,6
+483;27/08/2025;39;Esporte;São Paulo;Cancelado;4;119,5;478,0
+484;01/08/2025;325;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+485;12/08/2025;284;Esporte;Salvador;Concluído;2;119,5;239,0
+486;03/08/2025;317;Moda;São Paulo;Concluído;1;69,99;69,99
+487;09/08/2025;79;Casa;Salvador;Pendente;2;89,9;179,8
+488;11/08/2025;185;Moda;Recife;Concluído;1;69,99;69,99
+489;15/08/2025;185;Tecnologia;Rio de Janeiro;Concluído;1;249,9;249,9
+490;03/08/2025;96;Esporte;Salvador;Concluído;4;119,5;478,0
+491;01/08/2025;46;Casa;São Paulo;Concluído;1;89,9;89,9
+492;28/08/2025;198;Tecnologia;Recife;Concluído;4;249,9;999,6
+493;25/08/2025;44;Moda;Fortaleza;Concluído;2;69,99;139,98
+494;22/08/2025;195;Esporte;Curitiba;Concluído;3;119,5;358,5
+495;09/08/2025;253;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+496;09/08/2025;216;Moda;São Paulo;Concluído;1;69,99;69,99
+497;09/08/2025;127;Tecnologia;Fortaleza;Pendente;4;249,9;999,6
+498;15/08/2025;55;Esporte;Curitiba;Concluído;1;119,5;119,5
+499;11/08/2025;318;Moda;Salvador;Concluído;4;69,99;279,96
+500;14/08/2025;334;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+501;20/08/2025;356;Tecnologia;Curitiba;Concluído;3;249,9;749,7
+502;13/08/2025;164;Esporte;São Paulo;Pendente;4;119,5;478,0
+503;11/08/2025;193;Esporte;São Paulo;Concluído;3;119,5;358,5
+504;19/08/2025;103;Casa;São Paulo;Concluído;2;89,9;179,8
+505;24/08/2025;237;Casa;Fortaleza;Concluído;4;89,9;359,6
+506;27/08/2025;355;Tecnologia;Recife;Concluído;4;249,9;999,6
+507;21/08/2025;156;Esporte;Curitiba;Concluído;2;119,5;239,0
+508;26/08/2025;194;Moda;Recife;Concluído;4;69,99;279,96
+509;18/08/2025;260;Moda;Rio de Janeiro;Concluído;1;69,99;69,99
+510;23/08/2025;275;Tecnologia;São Paulo;Pendente;1;249,9;249,9
+511;25/08/2025;128;Casa;Fortaleza;Pendente;3;89,9;269,7
+512;21/08/2025;314;Esporte;Recife;Cancelado;4;119,5;478,0
+513;26/08/2025;221;Tecnologia;Recife;Concluído;1;249,9;249,9
+514;08/08/2025;262;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+515;12/08/2025;201;Moda;Salvador;Pendente;2;69,99;139,98
+516;01/08/2025;248;Tecnologia;Recife;Concluído;4;249,9;999,6
+517;04/08/2025;374;Casa;Curitiba;Concluído;3;89,9;269,7
+518;15/08/2025;106;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+519;04/08/2025;225;Moda;Fortaleza;Concluído;3;69,99;209,97
+520;10/08/2025;23;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+521;21/08/2025;56;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+522;18/08/2025;82;Esporte;São Paulo;Concluído;4;119,5;478,0
+523;08/08/2025;208;Moda;Fortaleza;Concluído;2;69,99;139,98
+524;13/08/2025;15;Moda;Fortaleza;Cancelado;2;69,99;139,98
+525;19/08/2025;220;Moda;Salvador;Concluído;2;69,99;139,98
+526;09/08/2025;361;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+527;12/08/2025;167;Esporte;Curitiba;Concluído;1;119,5;119,5
+528;22/08/2025;251;Tecnologia;São Paulo;Pendente;3;249,9;749,7
+529;20/08/2025;201;Moda;São Paulo;Concluído;3;69,99;209,97
+530;28/08/2025;235;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+531;22/08/2025;69;Casa;São Paulo;Concluído;2;89,9;179,8
+532;04/08/2025;94;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+533;20/08/2025;71;Moda;São Paulo;Concluído;4;69,99;279,96
+534;16/08/2025;326;Esporte;São Paulo;Pendente;2;119,5;239,0
+535;16/08/2025;148;Esporte;Curitiba;Concluído;3;119,5;358,5
+536;20/08/2025;28;Moda;Rio de Janeiro;Concluído;1;69,99;69,99
+537;05/08/2025;100;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+538;22/08/2025;252;Moda;Salvador;Concluído;4;69,99;279,96
+539;03/08/2025;290;Esporte;Recife;Concluído;3;119,5;358,5
+540;09/08/2025;116;Casa;São Paulo;Concluído;2;89,9;179,8
+541;19/08/2025;254;Moda;São Paulo;Concluído;1;69,99;69,99
+542;09/08/2025;279;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+543;18/08/2025;112;Moda;Salvador;Concluído;2;69,99;139,98
+544;28/08/2025;17;Tecnologia;Salvador;Concluído;3;249,9;749,7
+545;15/09/2025;61;Casa;Rio de Janeiro;Concluído;2;89,9;179,8
+546;28/09/2025;364;Tecnologia;São Paulo;Pendente;4;249,9;999,6
+547;20/09/2025;72;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+548;19/09/2025;180;Casa;São Paulo;Concluído;2;89,9;179,8
+549;23/09/2025;150;Tecnologia;São Paulo;Cancelado;3;249,9;749,7
+550;05/09/2025;211;Casa;Recife;Concluído;2;89,9;179,8
+551;08/09/2025;75;Esporte;Fortaleza;Concluído;2;119,5;239,0
+552;16/09/2025;73;Moda;São Paulo;Pendente;3;69,99;209,97
+553;13/09/2025;232;Moda;Recife;Pendente;1;69,99;69,99
+554;17/09/2025;143;Moda;Fortaleza;Concluído;4;69,99;279,96
+555;11/09/2025;298;Moda;Recife;Concluído;4;69,99;279,96
+556;28/09/2025;33;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+557;14/09/2025;109;Esporte;Salvador;Concluído;3;119,5;358,5
+558;11/09/2025;281;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+559;22/09/2025;25;Tecnologia;Recife;Concluído;4;249,9;999,6
+560;04/09/2025;81;Casa;Salvador;Concluído;1;89,9;89,9
+561;07/09/2025;353;Moda;Curitiba;Pendente;3;69,99;209,97
+562;28/09/2025;141;Esporte;Recife;Pendente;3;119,5;358,5
+563;03/09/2025;191;Tecnologia;Fortaleza;Pendente;2;249,9;499,8
+564;13/09/2025;321;Casa;São Paulo;Concluído;4;89,9;359,6
+565;23/09/2025;49;Casa;Recife;Concluído;4;89,9;359,6
+566;05/09/2025;304;Casa;Curitiba;Concluído;4;89,9;359,6
+567;01/09/2025;357;Casa;São Paulo;Concluído;4;89,9;359,6
+568;16/09/2025;37;Esporte;Curitiba;Concluído;1;119,5;119,5
+569;04/09/2025;161;Casa;São Paulo;Concluído;2;89,9;179,8
+570;25/09/2025;69;Moda;Fortaleza;Pendente;2;69,99;139,98
+571;17/09/2025;289;Casa;Recife;Cancelado;2;89,9;179,8
+572;12/09/2025;370;Moda;Curitiba;Pendente;2;69,99;139,98
+573;20/09/2025;352;Moda;Salvador;Concluído;1;69,99;69,99
+574;05/09/2025;64;Casa;São Paulo;Concluído;3;89,9;269,7
+575;11/09/2025;72;Moda;Curitiba;Concluído;1;69,99;69,99
+576;18/09/2025;308;Esporte;São Paulo;Cancelado;3;119,5;358,5
+577;28/09/2025;338;Casa;São Paulo;Concluído;2;89,9;179,8
+578;10/09/2025;331;Moda;Recife;Concluído;4;69,99;279,96
+579;04/09/2025;124;Moda;Salvador;Pendente;1;69,99;69,99
+580;12/09/2025;163;Casa;Curitiba;Concluído;4;89,9;359,6
+581;18/09/2025;350;Tecnologia;Curitiba;Concluído;1;249,9;249,9
+582;19/09/2025;35;Casa;Recife;Concluído;2;89,9;179,8
+583;02/09/2025;204;Casa;São Paulo;Concluído;4;89,9;359,6
+584;23/09/2025;206;Moda;Recife;Pendente;2;69,99;139,98
+585;03/09/2025;159;Tecnologia;Recife;Concluído;2;249,9;499,8
+586;18/09/2025;168;Esporte;Salvador;Cancelado;1;119,5;119,5
+587;23/09/2025;224;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+588;03/09/2025;223;Esporte;Recife;Concluído;1;119,5;119,5
+589;22/09/2025;380;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+590;23/09/2025;71;Casa;Fortaleza;Concluído;2;89,9;179,8
+591;12/09/2025;268;Moda;São Paulo;Concluído;2;69,99;139,98
+592;05/09/2025;138;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+593;26/09/2025;220;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+594;23/09/2025;296;Tecnologia;Fortaleza;Concluído;4;249,9;999,6
+595;17/09/2025;185;Moda;Recife;Concluído;2;69,99;139,98
+596;06/09/2025;131;Tecnologia;Rio de Janeiro;Concluído;1;249,9;249,9
+597;24/09/2025;261;Esporte;Recife;Concluído;1;119,5;119,5
+598;02/09/2025;242;Esporte;São Paulo;Concluído;2;119,5;239,0
+599;28/09/2025;19;Esporte;São Paulo;Pendente;4;119,5;478,0
+600;11/09/2025;128;Esporte;Salvador;Concluído;3;119,5;358,5
+601;19/09/2025;191;Casa;Recife;Concluído;1;89,9;89,9
+602;08/09/2025;265;Esporte;Recife;Concluído;1;119,5;119,5
+603;28/09/2025;145;Moda;Rio de Janeiro;Concluído;3;69,99;209,97
+604;18/09/2025;234;Casa;Recife;Concluído;2;89,9;179,8
+605;19/09/2025;156;Tecnologia;Fortaleza;Cancelado;2;249,9;499,8
+606;12/09/2025;303;Moda;Salvador;Concluído;2;69,99;139,98
+607;01/09/2025;210;Esporte;Recife;Concluído;3;119,5;358,5
+608;11/09/2025;1;Casa;Rio de Janeiro;Pendente;4;89,9;359,6
+609;04/09/2025;106;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+610;02/09/2025;73;Moda;Fortaleza;Concluído;1;69,99;69,99
+611;08/09/2025;267;Casa;Salvador;Concluído;4;89,9;359,6
+612;19/09/2025;49;Casa;São Paulo;Concluído;4;89,9;359,6
+613;19/09/2025;291;Casa;Recife;Concluído;2;89,9;179,8
+614;10/09/2025;134;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+615;11/09/2025;232;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+616;05/09/2025;300;Esporte;Recife;Concluído;1;119,5;119,5
+617;15/09/2025;239;Esporte;São Paulo;Concluído;1;119,5;119,5
+618;25/09/2025;107;Tecnologia;Salvador;Concluído;4;249,9;999,6
+619;28/09/2025;62;Tecnologia;Recife;Concluído;3;249,9;749,7
+620;07/09/2025;168;Casa;Curitiba;Concluído;2;89,9;179,8
+621;13/09/2025;263;Tecnologia;Recife;Pendente;3;249,9;749,7
+622;27/09/2025;90;Tecnologia;Recife;Concluído;4;249,9;999,6
+623;04/09/2025;237;Esporte;Recife;Concluído;1;119,5;119,5
+624;02/09/2025;114;Casa;Curitiba;Concluído;4;89,9;359,6
+625;22/09/2025;323;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+626;01/09/2025;34;Casa;Curitiba;Pendente;4;89,9;359,6
+627;03/09/2025;170;Esporte;Recife;Concluído;4;119,5;478,0
+628;06/09/2025;294;Casa;Salvador;Concluído;4;89,9;359,6
+629;13/10/2025;350;Casa;Salvador;Concluído;3;89,9;269,7
+630;06/10/2025;141;Esporte;São Paulo;Concluído;2;119,5;239,0
+631;20/10/2025;318;Casa;São Paulo;Concluído;3;89,9;269,7
+632;14/10/2025;282;Moda;Salvador;Concluído;1;69,99;69,99
+633;13/10/2025;71;Tecnologia;Salvador;Concluído;2;249,9;499,8
+634;13/10/2025;366;Casa;São Paulo;Concluído;4;89,9;359,6
+635;19/10/2025;258;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+636;01/10/2025;164;Esporte;São Paulo;Concluído;1;119,5;119,5
+637;02/10/2025;242;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+638;04/10/2025;127;Esporte;Fortaleza;Concluído;3;119,5;358,5
+639;25/10/2025;113;Casa;São Paulo;Concluído;3;89,9;269,7
+640;06/10/2025;122;Esporte;São Paulo;Concluído;3;119,5;358,5
+641;23/10/2025;359;Casa;São Paulo;Cancelado;2;89,9;179,8
+642;27/10/2025;253;Esporte;São Paulo;Concluído;2;119,5;239,0
+643;02/10/2025;47;Moda;Recife;Concluído;2;69,99;139,98
+644;17/10/2025;245;Casa;Recife;Concluído;2;89,9;179,8
+645;11/10/2025;368;Esporte;Curitiba;Concluído;1;119,5;119,5
+646;05/10/2025;301;Casa;Fortaleza;Concluído;1;89,9;89,9
+647;03/10/2025;192;Tecnologia;Fortaleza;Pendente;4;249,9;999,6
+648;11/10/2025;155;Casa;São Paulo;Concluído;2;89,9;179,8
+649;26/10/2025;328;Moda;Salvador;Pendente;3;69,99;209,97
+650;23/10/2025;288;Esporte;Fortaleza;Cancelado;3;119,5;358,5
+651;22/10/2025;302;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+652;24/10/2025;353;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+653;23/10/2025;294;Casa;Salvador;Cancelado;1;89,9;89,9
+654;20/10/2025;163;Esporte;Rio de Janeiro;Cancelado;2;119,5;239,0
+655;16/10/2025;73;Casa;São Paulo;Concluído;2;89,9;179,8
+656;11/10/2025;86;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+657;01/10/2025;136;Moda;Curitiba;Concluído;1;69,99;69,99
+658;09/10/2025;56;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+659;15/10/2025;376;Moda;Salvador;Concluído;4;69,99;279,96
+660;13/10/2025;180;Moda;São Paulo;Concluído;1;69,99;69,99
+661;26/10/2025;296;Moda;Fortaleza;Pendente;2;69,99;139,98
+662;15/10/2025;38;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+663;11/10/2025;134;Casa;Recife;Concluído;3;89,9;269,7
+664;13/10/2025;83;Esporte;Fortaleza;Concluído;1;119,5;119,5
+665;20/10/2025;315;Tecnologia;Salvador;Concluído;4;249,9;999,6
+666;20/10/2025;223;Esporte;Curitiba;Concluído;1;119,5;119,5
+667;07/10/2025;98;Tecnologia;Salvador;Concluído;3;249,9;749,7
+668;10/10/2025;122;Tecnologia;Recife;Concluído;4;249,9;999,6
+669;05/10/2025;28;Moda;São Paulo;Concluído;4;69,99;279,96
+670;10/10/2025;339;Casa;Fortaleza;Cancelado;4;89,9;359,6
+671;04/10/2025;14;Esporte;Curitiba;Concluído;3;119,5;358,5
+672;16/10/2025;60;Casa;São Paulo;Concluído;4;89,9;359,6
+673;22/10/2025;136;Moda;Recife;Pendente;4;69,99;279,96
+674;12/10/2025;196;Esporte;São Paulo;Concluído;4;119,5;478,0
+675;09/10/2025;226;Casa;Salvador;Concluído;2;89,9;179,8
+676;19/10/2025;32;Tecnologia;Curitiba;Pendente;1;249,9;249,9
+677;22/10/2025;177;Casa;Rio de Janeiro;Concluído;4;89,9;359,6
+678;18/10/2025;32;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+679;19/10/2025;121;Moda;Salvador;Concluído;1;69,99;69,99
+680;28/10/2025;366;Moda;Recife;Concluído;2;69,99;139,98
+681;25/10/2025;230;Casa;Curitiba;Concluído;2;89,9;179,8
+682;05/10/2025;22;Esporte;Salvador;Concluído;4;119,5;478,0
+683;27/10/2025;322;Esporte;Curitiba;Cancelado;3;119,5;358,5
+684;24/10/2025;35;Tecnologia;Recife;Concluído;4;249,9;999,6
+685;28/10/2025;142;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+686;04/10/2025;213;Moda;Curitiba;Concluído;1;69,99;69,99
+687;19/10/2025;52;Casa;Rio de Janeiro;Concluído;3;89,9;269,7
+688;09/10/2025;197;Moda;Fortaleza;Concluído;4;69,99;279,96
+689;06/10/2025;142;Casa;Salvador;Concluído;4;89,9;359,6
+690;13/10/2025;170;Casa;Fortaleza;Concluído;1;89,9;89,9
+691;09/10/2025;191;Moda;Recife;Concluído;3;69,99;209,97
+692;09/10/2025;252;Tecnologia;Rio de Janeiro;Pendente;1;249,9;249,9
+693;05/10/2025;154;Esporte;Fortaleza;Concluído;3;119,5;358,5
+694;24/10/2025;214;Tecnologia;São Paulo;Pendente;1;249,9;249,9
+695;15/10/2025;109;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+696;27/10/2025;29;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+697;23/10/2025;260;Tecnologia;Salvador;Concluído;1;249,9;249,9
+698;07/10/2025;103;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+699;15/10/2025;26;Casa;São Paulo;Concluído;3;89,9;269,7
+700;27/10/2025;238;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+701;08/10/2025;191;Casa;Salvador;Cancelado;4;89,9;359,6
+702;28/10/2025;243;Esporte;São Paulo;Concluído;3;119,5;358,5
+703;06/10/2025;133;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+704;13/10/2025;26;Casa;Curitiba;Cancelado;2;89,9;179,8
+705;21/10/2025;116;Esporte;Fortaleza;Concluído;3;119,5;358,5
+706;17/10/2025;11;Moda;Rio de Janeiro;Pendente;1;69,99;69,99
+707;05/10/2025;332;Moda;Curitiba;Cancelado;1;69,99;69,99
+708;09/10/2025;312;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+709;13/10/2025;179;Moda;Salvador;Concluído;2;69,99;139,98
+710;10/10/2025;347;Moda;São Paulo;Cancelado;4;69,99;279,96
+711;01/10/2025;262;Casa;Fortaleza;Concluído;3;89,9;269,7
+712;22/10/2025;56;Tecnologia;Salvador;Concluído;3;249,9;749,7
+713;21/10/2025;167;Tecnologia;Rio de Janeiro;Concluído;3;249,9;749,7
+714;07/10/2025;77;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+715;22/10/2025;164;Moda;Fortaleza;Concluído;1;69,99;69,99
+716;10/10/2025;133;Moda;Salvador;Concluído;4;69,99;279,96
+717;19/10/2025;363;Casa;São Paulo;Concluído;3;89,9;269,7
+718;22/10/2025;274;Esporte;Fortaleza;Concluído;3;119,5;358,5
+719;28/10/2025;88;Tecnologia;Rio de Janeiro;Pendente;2;249,9;499,8
+720;04/10/2025;242;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+721;21/10/2025;46;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+722;14/10/2025;170;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+723;28/10/2025;61;Moda;Salvador;Concluído;1;69,99;69,99
+724;07/10/2025;257;Moda;Recife;Pendente;4;69,99;279,96
+725;14/11/2025;28;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+726;11/11/2025;210;Esporte;São Paulo;Concluído;2;119,5;239,0
+727;28/11/2025;367;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+728;21/11/2025;91;Tecnologia;São Paulo;Pendente;1;249,9;249,9
+729;15/11/2025;141;Casa;Curitiba;Concluído;2;89,9;179,8
+730;26/11/2025;46;Moda;Curitiba;Cancelado;4;69,99;279,96
+731;13/11/2025;220;Moda;Salvador;Concluído;1;69,99;69,99
+732;18/11/2025;103;Casa;Fortaleza;Concluído;1;89,9;89,9
+733;25/11/2025;272;Tecnologia;Curitiba;Concluído;1;249,9;249,9
+734;08/11/2025;356;Esporte;São Paulo;Concluído;2;119,5;239,0
+735;13/11/2025;258;Casa;São Paulo;Concluído;2;89,9;179,8
+736;27/11/2025;24;Casa;São Paulo;Concluído;4;89,9;359,6
+737;14/11/2025;352;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+738;25/11/2025;97;Tecnologia;Curitiba;Concluído;1;249,9;249,9
+739;08/11/2025;373;Esporte;Curitiba;Concluído;1;119,5;119,5
+740;04/11/2025;188;Esporte;Fortaleza;Pendente;1;119,5;119,5
+741;21/11/2025;131;Moda;Rio de Janeiro;Concluído;1;69,99;69,99
+742;22/11/2025;56;Casa;Fortaleza;Concluído;1;89,9;89,9
+743;14/11/2025;228;Casa;Salvador;Concluído;3;89,9;269,7
+744;23/11/2025;79;Moda;Curitiba;Pendente;1;69,99;69,99
+745;14/11/2025;339;Tecnologia;Recife;Pendente;3;249,9;749,7
+746;14/11/2025;54;Esporte;São Paulo;Cancelado;1;119,5;119,5
+747;04/11/2025;55;Tecnologia;Salvador;Concluído;2;249,9;499,8
+748;27/11/2025;268;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+749;06/11/2025;21;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+750;11/11/2025;121;Moda;Recife;Concluído;1;69,99;69,99
+751;27/11/2025;294;Casa;Fortaleza;Concluído;2;89,9;179,8
+752;25/11/2025;262;Casa;Recife;Concluído;3;89,9;269,7
+753;15/11/2025;152;Esporte;São Paulo;Concluído;1;119,5;119,5
+754;27/11/2025;90;Casa;Rio de Janeiro;Concluído;3;89,9;269,7
+755;26/11/2025;347;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+756;28/11/2025;24;Casa;Recife;Concluído;2;89,9;179,8
+757;12/11/2025;225;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+758;27/11/2025;176;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+759;15/11/2025;140;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+760;21/11/2025;86;Moda;Recife;Concluído;1;69,99;69,99
+761;04/11/2025;214;Esporte;São Paulo;Concluído;4;119,5;478,0
+762;20/11/2025;195;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+763;16/11/2025;250;Esporte;Recife;Concluído;4;119,5;478,0
+764;03/11/2025;134;Casa;Fortaleza;Concluído;1;89,9;89,9
+765;22/11/2025;174;Esporte;São Paulo;Concluído;1;119,5;119,5
+766;22/11/2025;373;Moda;Curitiba;Concluído;3;69,99;209,97
+767;05/11/2025;286;Moda;São Paulo;Concluído;1;69,99;69,99
+768;17/11/2025;241;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+769;25/11/2025;252;Casa;São Paulo;Concluído;3;89,9;269,7
+770;02/11/2025;260;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+771;27/11/2025;121;Moda;Recife;Concluído;4;69,99;279,96
+772;03/11/2025;256;Moda;Salvador;Concluído;1;69,99;69,99
+773;24/11/2025;335;Moda;Recife;Concluído;4;69,99;279,96
+774;02/11/2025;286;Moda;São Paulo;Concluído;1;69,99;69,99
+775;17/11/2025;288;Tecnologia;Curitiba;Pendente;4;249,9;999,6
+776;12/11/2025;28;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+777;18/11/2025;318;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+778;04/11/2025;50;Moda;Rio de Janeiro;Pendente;2;69,99;139,98
+779;11/11/2025;182;Casa;Rio de Janeiro;Pendente;3;89,9;269,7
+780;23/11/2025;55;Tecnologia;Recife;Concluído;4;249,9;999,6
+781;27/11/2025;368;Esporte;Fortaleza;Concluído;1;119,5;119,5
+782;20/11/2025;101;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+783;15/11/2025;98;Esporte;Fortaleza;Concluído;1;119,5;119,5
+784;02/11/2025;325;Moda;Rio de Janeiro;Pendente;1;69,99;69,99
+785;15/11/2025;338;Moda;São Paulo;Concluído;2;69,99;139,98
+786;01/11/2025;272;Moda;Fortaleza;Concluído;4;69,99;279,96
+787;17/11/2025;91;Moda;Fortaleza;Cancelado;2;69,99;139,98
+788;04/11/2025;199;Esporte;Fortaleza;Cancelado;3;119,5;358,5
+789;14/11/2025;312;Moda;Fortaleza;Concluído;3;69,99;209,97
+790;11/11/2025;151;Moda;Salvador;Concluído;2;69,99;139,98
+791;20/11/2025;359;Moda;Fortaleza;Concluído;3;69,99;209,97
+792;23/11/2025;378;Tecnologia;São Paulo;Pendente;2;249,9;499,8
+793;07/11/2025;320;Esporte;Fortaleza;Concluído;3;119,5;358,5
+794;23/11/2025;333;Esporte;Curitiba;Concluído;3;119,5;358,5
+795;25/11/2025;181;Casa;São Paulo;Concluído;4;89,9;359,6
+796;28/11/2025;217;Tecnologia;Rio de Janeiro;Concluído;1;249,9;249,9
+797;13/11/2025;75;Casa;Recife;Pendente;1;89,9;89,9
+798;09/11/2025;83;Esporte;São Paulo;Pendente;3;119,5;358,5
+799;27/11/2025;32;Esporte;Fortaleza;Concluído;2;119,5;239,0
+800;12/11/2025;232;Casa;Recife;Cancelado;2;89,9;179,8
+801;08/11/2025;262;Moda;Rio de Janeiro;Concluído;1;69,99;69,99
+802;13/11/2025;214;Moda;Rio de Janeiro;Pendente;3;69,99;209,97
+803;01/11/2025;129;Casa;Curitiba;Cancelado;4;89,9;359,6
+804;21/11/2025;361;Esporte;Fortaleza;Pendente;3;119,5;358,5
+805;25/11/2025;372;Esporte;Curitiba;Concluído;4;119,5;478,0
+806;22/11/2025;39;Esporte;Curitiba;Concluído;1;119,5;119,5
+807;02/11/2025;220;Moda;São Paulo;Concluído;3;69,99;209,97
+808;06/11/2025;300;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+809;15/11/2025;364;Tecnologia;Curitiba;Concluído;2;249,9;499,8
+810;20/11/2025;27;Tecnologia;Rio de Janeiro;Pendente;3;249,9;749,7
+811;26/11/2025;294;Moda;São Paulo;Concluído;1;69,99;69,99
+812;17/11/2025;113;Tecnologia;Curitiba;Concluído;1;249,9;249,9
+813;14/11/2025;279;Esporte;São Paulo;Concluído;1;119,5;119,5
+814;08/11/2025;110;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+815;10/11/2025;112;Tecnologia;Rio de Janeiro;Cancelado;4;249,9;999,6
+816;04/11/2025;343;Casa;São Paulo;Concluído;2;89,9;179,8
+817;02/11/2025;350;Esporte;São Paulo;Concluído;1;119,5;119,5
+818;09/11/2025;277;Moda;Fortaleza;Concluído;1;69,99;69,99
+819;17/11/2025;261;Tecnologia;Salvador;Concluído;1;249,9;249,9
+820;21/11/2025;99;Tecnologia;São Paulo;Concluído;1;249,9;249,9
+821;06/11/2025;276;Casa;São Paulo;Concluído;1;89,9;89,9
+822;22/11/2025;323;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+823;07/11/2025;276;Casa;Rio de Janeiro;Concluído;1;89,9;89,9
+824;01/11/2025;236;Esporte;Fortaleza;Concluído;1;119,5;119,5
+825;03/11/2025;28;Casa;Curitiba;Concluído;1;89,9;89,9
+826;09/11/2025;209;Esporte;Salvador;Concluído;4;119,5;478,0
+827;11/11/2025;9;Moda;Salvador;Pendente;1;69,99;69,99
+828;21/11/2025;369;Casa;São Paulo;Concluído;1;89,9;89,9
+829;12/11/2025;258;Casa;Recife;Concluído;3;89,9;269,7
+830;10/11/2025;225;Casa;Salvador;Concluído;1;89,9;89,9
+831;06/11/2025;274;Moda;Curitiba;Concluído;4;69,99;279,96
+832;21/11/2025;74;Tecnologia;São Paulo;Pendente;3;249,9;749,7
+833;18/11/2025;285;Casa;Curitiba;Concluído;1;89,9;89,9
+834;19/11/2025;306;Casa;Salvador;Concluído;1;89,9;89,9
+835;07/11/2025;380;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+836;21/11/2025;263;Moda;Curitiba;Concluído;2;69,99;139,98
+837;20/11/2025;130;Esporte;Curitiba;Concluído;2;119,5;239,0
+838;28/11/2025;282;Casa;Salvador;Pendente;1;89,9;89,9
+839;22/11/2025;35;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+840;11/11/2025;183;Moda;Curitiba;Pendente;2;69,99;139,98
+841;10/11/2025;318;Casa;Recife;Concluído;3;89,9;269,7
+842;15/11/2025;169;Moda;São Paulo;Pendente;3;69,99;209,97
+843;19/11/2025;291;Esporte;São Paulo;Concluído;4;119,5;478,0
+844;01/11/2025;161;Esporte;Curitiba;Concluído;4;119,5;478,0
+845;27/11/2025;185;Tecnologia;Curitiba;Pendente;3;249,9;749,7
+846;15/11/2025;229;Moda;São Paulo;Concluído;4;69,99;279,96
+847;06/11/2025;331;Casa;São Paulo;Concluído;3;89,9;269,7
+848;18/11/2025;101;Esporte;São Paulo;Pendente;1;119,5;119,5
+849;01/11/2025;260;Casa;Fortaleza;Concluído;4;89,9;359,6
+850;02/11/2025;283;Esporte;São Paulo;Concluído;4;119,5;478,0
+851;12/11/2025;201;Esporte;Curitiba;Cancelado;3;119,5;358,5
+852;15/11/2025;257;Esporte;São Paulo;Concluído;4;119,5;478,0
+853;17/11/2025;6;Tecnologia;Fortaleza;Concluído;2;249,9;499,8
+854;15/11/2025;82;Esporte;Curitiba;Cancelado;2;119,5;239,0
+855;12/11/2025;21;Moda;Curitiba;Concluído;2;69,99;139,98
+856;09/11/2025;190;Casa;Curitiba;Concluído;2;89,9;179,8
+857;13/11/2025;241;Tecnologia;Salvador;Concluído;1;249,9;249,9
+858;04/11/2025;361;Tecnologia;São Paulo;Pendente;3;249,9;749,7
+859;19/11/2025;279;Tecnologia;São Paulo;Concluído;4;249,9;999,6
+860;12/11/2025;301;Moda;Fortaleza;Concluído;3;69,99;209,97
+861;08/11/2025;265;Moda;Salvador;Concluído;3;69,99;209,97
+862;26/11/2025;247;Moda;São Paulo;Concluído;2;69,99;139,98
+863;06/11/2025;118;Moda;Recife;Concluído;3;69,99;209,97
+864;05/11/2025;96;Esporte;Curitiba;Concluído;1;119,5;119,5
+865;14/11/2025;170;Esporte;Fortaleza;Concluído;4;119,5;478,0
+866;16/11/2025;108;Moda;São Paulo;Concluído;4;69,99;279,96
+867;08/11/2025;23;Casa;Curitiba;Cancelado;2;89,9;179,8
+868;21/11/2025;263;Esporte;Recife;Cancelado;2;119,5;239,0
+869;06/11/2025;133;Casa;Curitiba;Concluído;4;89,9;359,6
+870;24/12/2025;373;Casa;Fortaleza;Concluído;1;89,9;89,9
+871;15/12/2025;311;Esporte;Salvador;Concluído;2;119,5;239,0
+872;27/12/2025;211;Esporte;São Paulo;Concluído;2;119,5;239,0
+873;06/12/2025;371;Tecnologia;Fortaleza;Concluído;4;249,9;999,6
+874;08/12/2025;194;Casa;Salvador;Concluído;1;89,9;89,9
+875;07/12/2025;268;Casa;Rio de Janeiro;Concluído;4;89,9;359,6
+876;20/12/2025;50;Esporte;Curitiba;Concluído;1;119,5;119,5
+877;03/12/2025;247;Casa;Fortaleza;Concluído;1;89,9;89,9
+878;17/12/2025;216;Moda;São Paulo;Concluído;4;69,99;279,96
+879;26/12/2025;247;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+880;14/12/2025;69;Casa;São Paulo;Concluído;2;89,9;179,8
+881;10/12/2025;307;Casa;São Paulo;Concluído;3;89,9;269,7
+882;01/12/2025;364;Esporte;Fortaleza;Concluído;1;119,5;119,5
+883;13/12/2025;336;Casa;Curitiba;Concluído;4;89,9;359,6
+884;04/12/2025;80;Tecnologia;Salvador;Pendente;3;249,9;749,7
+885;28/12/2025;275;Tecnologia;Salvador;Cancelado;3;249,9;749,7
+886;22/12/2025;204;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+887;06/12/2025;190;Moda;São Paulo;Concluído;4;69,99;279,96
+888;10/12/2025;296;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+889;24/12/2025;118;Casa;Salvador;Concluído;1;89,9;89,9
+890;17/12/2025;206;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+891;13/12/2025;326;Esporte;Recife;Concluído;2;119,5;239,0
+892;20/12/2025;223;Moda;Recife;Concluído;3;69,99;209,97
+893;12/12/2025;41;Esporte;São Paulo;Concluído;4;119,5;478,0
+894;20/12/2025;336;Moda;São Paulo;Concluído;1;69,99;69,99
+895;21/12/2025;254;Esporte;Salvador;Concluído;2;119,5;239,0
+896;07/12/2025;18;Tecnologia;Rio de Janeiro;Cancelado;2;249,9;499,8
+897;22/12/2025;19;Esporte;São Paulo;Concluído;1;119,5;119,5
+898;03/12/2025;142;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+899;13/12/2025;301;Moda;Curitiba;Concluído;1;69,99;69,99
+900;03/12/2025;282;Casa;São Paulo;Concluído;3;89,9;269,7
+901;27/12/2025;142;Tecnologia;Curitiba;Cancelado;2;249,9;499,8
+902;13/12/2025;295;Moda;Recife;Concluído;2;69,99;139,98
+903;17/12/2025;55;Moda;São Paulo;Concluído;3;69,99;209,97
+904;04/12/2025;263;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+905;13/12/2025;289;Moda;Salvador;Concluído;3;69,99;209,97
+906;22/12/2025;236;Moda;São Paulo;Concluído;4;69,99;279,96
+907;09/12/2025;35;Casa;Salvador;Pendente;2;89,9;179,8
+908;26/12/2025;162;Esporte;Salvador;Concluído;1;119,5;119,5
+909;08/12/2025;148;Tecnologia;Recife;Concluído;3;249,9;749,7
+910;18/12/2025;92;Casa;Salvador;Concluído;3;89,9;269,7
+911;19/12/2025;138;Esporte;Curitiba;Pendente;2;119,5;239,0
+912;24/12/2025;103;Moda;Curitiba;Concluído;3;69,99;209,97
+913;08/12/2025;104;Esporte;Rio de Janeiro;Concluído;3;119,5;358,5
+914;25/12/2025;55;Esporte;Recife;Concluído;4;119,5;478,0
+915;25/12/2025;278;Casa;Recife;Concluído;3;89,9;269,7
+916;16/12/2025;295;Tecnologia;Rio de Janeiro;Concluído;4;249,9;999,6
+917;25/12/2025;262;Esporte;São Paulo;Concluído;2;119,5;239,0
+918;02/12/2025;270;Esporte;Rio de Janeiro;Concluído;4;119,5;478,0
+919;17/12/2025;178;Casa;Salvador;Pendente;2;89,9;179,8
+920;04/12/2025;358;Moda;São Paulo;Concluído;3;69,99;209,97
+921;01/12/2025;346;Casa;Curitiba;Concluído;1;89,9;89,9
+922;12/12/2025;314;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+923;08/12/2025;138;Tecnologia;Salvador;Cancelado;3;249,9;749,7
+924;06/12/2025;256;Tecnologia;Salvador;Concluído;4;249,9;999,6
+925;12/12/2025;206;Tecnologia;São Paulo;Concluído;2;249,9;499,8
+926;19/12/2025;352;Esporte;Curitiba;Concluído;3;119,5;358,5
+927;18/12/2025;222;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+928;26/12/2025;379;Esporte;Curitiba;Concluído;1;119,5;119,5
+929;14/12/2025;256;Esporte;Curitiba;Pendente;3;119,5;358,5
+930;10/12/2025;129;Moda;São Paulo;Cancelado;1;69,99;69,99
+931;04/12/2025;354;Moda;Curitiba;Concluído;2;69,99;139,98
+932;16/12/2025;323;Tecnologia;Recife;Concluído;3;249,9;749,7
+933;12/12/2025;185;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+934;01/12/2025;211;Tecnologia;Recife;Concluído;2;249,9;499,8
+935;25/12/2025;146;Esporte;São Paulo;Concluído;4;119,5;478,0
+936;03/12/2025;196;Moda;São Paulo;Concluído;4;69,99;279,96
+937;28/12/2025;86;Esporte;Fortaleza;Concluído;4;119,5;478,0
+938;28/12/2025;37;Moda;Recife;Concluído;3;69,99;209,97
+939;11/12/2025;163;Esporte;Fortaleza;Concluído;3;119,5;358,5
+940;09/12/2025;228;Moda;Rio de Janeiro;Concluído;4;69,99;279,96
+941;06/12/2025;95;Moda;Rio de Janeiro;Concluído;2;69,99;139,98
+942;22/12/2025;129;Esporte;Fortaleza;Concluído;2;119,5;239,0
+943;13/12/2025;53;Esporte;Recife;Concluído;4;119,5;478,0
+944;01/12/2025;204;Casa;São Paulo;Concluído;1;89,9;89,9
+945;20/12/2025;80;Tecnologia;Recife;Pendente;4;249,9;999,6
+946;08/12/2025;127;Tecnologia;Fortaleza;Concluído;4;249,9;999,6
+947;05/12/2025;270;Esporte;Rio de Janeiro;Concluído;1;119,5;119,5
+948;22/12/2025;183;Casa;Rio de Janeiro;Concluído;4;89,9;359,6
+949;28/12/2025;277;Moda;São Paulo;Concluído;4;69,99;279,96
+950;23/12/2025;277;Esporte;Curitiba;Cancelado;4;119,5;478,0
+951;17/12/2025;328;Moda;Fortaleza;Concluído;3;69,99;209,97
+952;16/12/2025;277;Tecnologia;Curitiba;Concluído;4;249,9;999,6
+953;12/12/2025;212;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+954;01/12/2025;268;Casa;Rio de Janeiro;Concluído;3;89,9;269,7
+955;16/12/2025;274;Tecnologia;Recife;Concluído;4;249,9;999,6
+956;01/12/2025;221;Tecnologia;Rio de Janeiro;Concluído;2;249,9;499,8
+957;18/12/2025;192;Casa;Curitiba;Concluído;4;89,9;359,6
+958;08/12/2025;84;Moda;Fortaleza;Pendente;4;69,99;279,96
+959;08/12/2025;135;Moda;Recife;Concluído;2;69,99;139,98
+960;10/12/2025;333;Tecnologia;Fortaleza;Concluído;3;249,9;749,7
+961;07/12/2025;36;Moda;Curitiba;Concluído;3;69,99;209,97
+962;21/12/2025;234;Casa;São Paulo;Concluído;3;89,9;269,7
+963;07/12/2025;165;Moda;Recife;Concluído;1;69,99;69,99
+964;06/12/2025;53;Casa;São Paulo;Concluído;2;89,9;179,8
+965;24/12/2025;5;Moda;Curitiba;Concluído;2;69,99;139,98
+966;16/12/2025;112;Casa;São Paulo;Concluído;3;89,9;269,7
+967;12/12/2025;238;Moda;Fortaleza;Concluído;3;69,99;209,97
+968;27/12/2025;75;Casa;Recife;Concluído;4;89,9;359,6
+969;18/12/2025;241;Casa;Curitiba;Concluído;3;89,9;269,7
+970;27/12/2025;7;Moda;Recife;Concluído;4;69,99;279,96
+971;08/12/2025;378;Moda;Recife;Concluído;4;69,99;279,96
+972;17/12/2025;341;Casa;Curitiba;Concluído;4;89,9;359,6
+973;11/12/2025;82;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+974;16/12/2025;327;Tecnologia;São Paulo;Concluído;3;249,9;749,7
+975;28/12/2025;342;Casa;Curitiba;Concluído;2;89,9;179,8
+976;11/12/2025;8;Moda;Curitiba;Concluído;1;69,99;69,99
+977;26/12/2025;125;Moda;Recife;Concluído;4;69,99;279,96
+978;12/12/2025;46;Esporte;Curitiba;Concluído;4;119,5;478,0
+979;22/12/2025;317;Casa;São Paulo;Pendente;1;89,9;89,9
+980;12/12/2025;331;Casa;Curitiba;Concluído;1;89,9;89,9
+981;16/12/2025;120;Esporte;São Paulo;Concluído;3;119,5;358,5
+982;24/12/2025;99;Moda;Recife;Concluído;3;69,99;209,97
+983;09/12/2025;21;Esporte;Salvador;Concluído;3;119,5;358,5
+984;07/12/2025;291;Moda;Curitiba;Concluído;3;69,99;209,97
+985;24/12/2025;240;Tecnologia;São Paulo;Cancelado;2;249,9;499,8
+986;17/12/2025;80;Casa;Salvador;Concluído;3;89,9;269,7
+987;15/12/2025;1;Tecnologia;Rio de Janeiro;Pendente;4;249,9;999,6
+988;01/12/2025;318;Esporte;Rio de Janeiro;Concluído;2;119,5;239,0
+989;24/12/2025;33;Tecnologia;Fortaleza;Concluído;4;249,9;999,6
+990;17/12/2025;350;Esporte;Salvador;Concluído;2;119,5;239,0
+991;11/12/2025;210;Tecnologia;Fortaleza;Concluído;1;249,9;249,9
+992;17/12/2025;338;Casa;Recife;Concluído;2;89,9;179,8
+993;28/12/2025;17;Esporte;Curitiba;Concluído;4;119,5;478,0
